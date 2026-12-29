@@ -7,14 +7,13 @@ categories:
   - Poesía
 ---
 
-[Quiero comunicar que desde hace tiempo he puesto en la
-]{style="font-family:lucida grande;"}[[Biblioteca]{style="font-family:lucida grande;"}](http://lorealenelespejo.blogspot.com/2007/05/docuteca.html)[
+Quiero comunicar que desde hace tiempo he puesto en la
+[Biblioteca](http://lorealenelespejo.blogspot.com/2007/05/docuteca.html)
 un libro de poesía mío, llamado
-«]{style="font-family:lucida grande;"}[[Pequeño estudio de la
-verdad]{style="font-family:lucida grande;"}](http://docs.google.com/Doc?id=dk4fxk2_6g9sgft&pli=1)[»
+«[Pequeño estudio de la
+verdad](http://docs.google.com/Doc?id=dk4fxk2_6g9sgft&pli=1)»
 no está evidentemente publicado, sino en el formato que ahora lo hago,
-con un ]{style="font-family:lucida grande;"}[[contrato
-coloriuris]{style="font-family:lucida grande;"}](https://www.coloriuris.net/contratos/7c99af7894aec40feaba2f4644d416cb)
+con un [contrato coloriuris](https://www.coloriuris.net/contratos/7c99af7894aec40feaba2f4644d416cb)
 
 (si lo he puesto aquí es precisamente porque permite el registro de la
 obra). Un pequeño estudio del libro en [Pequeño estudio de la verdad
