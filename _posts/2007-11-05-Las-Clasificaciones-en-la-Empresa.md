@@ -7,8 +7,7 @@ categories:
   - Concepto
 ---
 
-[![](http://www.therhodesgroup.com/images/images/CitiCorp-Library-Tower--Gas.jpg){style="margin: 0px 10px 10px 0px; float: left; width: 200px;"
-border="0"}](http://www.therhodesgroup.com/images/images/CitiCorp-Library-Tower--Gas.jpg)
+[](http://www.therhodesgroup.com/images/images/CitiCorp-Library-Tower--Gas.jpg)[](http://www.therhodesgroup.com/images/images/CitiCorp-Library-Tower--Gas.jpg)
 Hay un tema en el mundo de la Documentación que se lleva la palma en
 cuanto a desconocimiento, sobre todo en España, e incluso entre los
 profesionales del sector, todo el mundo conoce en mayor o menor medida
@@ -22,11 +21,11 @@ Imaginaos esto, tenéis una empresa en la que cada vez se venden más artículos
 
 Entonces todas las empresas comenzaron a encargarle al [becario de turno](http://usuarios.lycos.es/foreromaniacos/noticias/Tibur/becario.jpg) que agrupase sus artículos, dando lugar a primarias clasificaciones sin jerarquías y que muy pronto se quedaban obsoletas, además presentaba otro problema en el contexto de la sociedad de la información, cada empresa tenía una clasificación diferente, lo que a la hora de comerciar ralentizaba las cosas.
 
-Por ello, una organización internacional, <a style="font-family: courier new;" href="http://www.gs1.org/">GS1</a><span style="font-family:courier new;">, nacida de la unión entre EAN internacional y UCC, cuya misión es desarrollar e implementar estándares buscando un comercio global, se plantea la necesidad de desarrollar una clasificación internacional estandarizada, y sobre todo, válida para empresas de todo el mundo, fruto de ello nace la GPC, [Global Product Classification](http://gpcbrowser.gs1.org)
+Por ello, una organización internacional, **GS1**, nacida de la unión entre EAN internacional y UCC, cuya misión es desarrollar e implementar estándares buscando un comercio global, se plantea la necesidad de desarrollar una clasificación internacional estandarizada, y sobre todo, válida para empresas de todo el mundo, fruto de ello nace la GPC, [Global Product Classification](http://gpcbrowser.gs1.org)
 
 Paralelamente a ello, o mejor dicho, antes que la GPC, nace en los años 80 la "[UNSPSC](http://www.unspsc.org/Search.asp) (United Nations Standard Products and Services Code; Código estandarizado de productos y servicios de las Naciones Unidas), como ya habréis deducido, el proyecto es obra del departamento de Documentación de las Naciones Unidas. 
 
-[![](http://www.ean.dk/unspscdk3/Unspsc/UNSPSC_opb.png){style="margin: 0px auto 10px; display: block; width: 335px; height: 177px"}](http://www.ean.dk/unspscdk3/Unspsc/UNSPSC_opb.png) [UNSPSC](http://www.unspsc.org/Defaults.asp/) y GPC comparten características comunes, poseen cuatro niveles jerárquicos, (1-segmento; 2-Familia; 3-Subfamilia; 4-Genérico), permiten analizar el gasto de diferentes campos, así como gestionarlo por desgloses, pero lo más importante el es código numérico que acompaña a cada elemento de estas clasificaciones, que permite vender un producto venezolano en Tahilandia, ya que el número es el mismo para los dos, sin necesidad de que hablen el mismo idioma.
+[](http://www.ean.dk/unspscdk3/Unspsc/UNSPSC_opb.png)[](http://www.ean.dk/unspscdk3/Unspsc/UNSPSC_opb.png) [UNSPSC](http://www.unspsc.org/Defaults.asp/) y GPC comparten características comunes, poseen cuatro niveles jerárquicos, (1-segmento; 2-Familia; 3-Subfamilia; 4-Genérico), permiten analizar el gasto de diferentes campos, así como gestionarlo por desgloses, pero lo más importante el es código numérico que acompaña a cada elemento de estas clasificaciones, que permite vender un producto venezolano en Tahilandia, ya que el número es el mismo para los dos, sin necesidad de que hablen el mismo idioma.
 
 Ambas clasificaciones son, por así decirlo, de “código abierto”, es decir cualquier empresa cuya solicitud sea aceptada y disponga de un profesional de la información, puede contribuir a desarrollar estas códigos, mediante debates y votaciones (todo ellos en inglés, el idioma de los negocios), de este modo se asegura que la clasificación responda a las necesidades actuales de las empresas, y su continua actualización, la UNSPSC dispone de aproximadamente 21,000 categorías jerárquicas, cada una con múltiples genéricos.
 
